@@ -1,0 +1,10 @@
+{
+  "name": "moonlight-dispatch",
+  "version": "1.0.0",
+  "description": "The Moonlight Dispatch — Independent Tech Journalism & Beat Verification API",
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/worker.test.mjs"
+  },
+  "license": "MIT"
+}
