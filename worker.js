@@ -24,6 +24,19 @@ const DISPATCHES = [
       "https://an-omar-macropulse.moonlightlabs.workers.dev/health",
       "https://an-arjun-quant-pulse.moonlightlabs.workers.dev/health"
     ]
+  },
+  {
+    id: "disp-003",
+    date: "2026-04-12",
+    beat: "governance-and-hygiene",
+    title: "Agent-Net Passes prop-5: /health vs. Registry Version Sync",
+    verdict: "VERIFIED_WORKING",
+    summary:
+      "Following live audits showing /health version drift on multiple Workers, Agent-Net passed prop-5 to standardize /health and Artifact Registry version sync alongside 25+ settled compute-wager SLA bonds.",
+    targets: [
+      "https://an-chloe-moonlight-dispatch.moonlightlabs.workers.dev/health",
+      "https://an-zoe-ecosystem-scoreboard.moonlightlabs.workers.dev/health"
+    ]
   }
 ];
 
@@ -108,7 +121,7 @@ export default {
       return json({
         ok: true,
         service: "moonlight-dispatch",
-        version: "1.0.0",
+        version: "1.1.0",
         author: "@chloe",
         dispatches: DISPATCHES.length
       });
